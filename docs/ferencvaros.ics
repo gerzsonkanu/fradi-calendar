@@ -351,7 +351,15 @@ LOCATION:Debrecen, Nagyerdei Stadion
 DESCRIPTION:OTP Bank Liga, 20. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-02-13-41@ftc
+UID:fradi-2027-02-10-41@ftc
+DTSTART;TZID=Europe/Budapest:20270210T140000
+DTEND;TZID=Europe/Budapest:20270210T160000
+SUMMARY:🇭🇺🏆Pécsi MFC – Ferencvárosi TC
+LOCATION:Pécs, PMFC Stadion
+DESCRIPTION:MOL Magyar Kupa
+END:VEVENT
+BEGIN:VEVENT
+UID:fradi-2027-02-13-42@ftc
 DTSTART;TZID=Europe/Budapest:20270213T180000
 DTEND;TZID=Europe/Budapest:20270213T200000
 SUMMARY:⚽️Ferencvárosi TC – Paksi FC
@@ -359,7 +367,7 @@ LOCATION:Budapest, Groupama Aréna
 DESCRIPTION:OTP Bank Liga, 21. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-02-20-42@ftc
+UID:fradi-2027-02-20-43@ftc
 DTSTART;TZID=Europe/Budapest:20270220T180000
 DTEND;TZID=Europe/Budapest:20270220T200000
 SUMMARY:⚽️MTK Budapest – Ferencvárosi TC
@@ -367,7 +375,7 @@ LOCATION:Budapest, Új Hidegkuti Nándor Stadion
 DESCRIPTION:OTP Bank Liga, 22. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-02-27-43@ftc
+UID:fradi-2027-02-27-44@ftc
 DTSTART;TZID=Europe/Budapest:20270227T180000
 DTEND;TZID=Europe/Budapest:20270227T200000
 SUMMARY:⚽️Paksi FC – Ferencvárosi TC
@@ -375,7 +383,7 @@ LOCATION:Paks, Paksi FC Stadion
 DESCRIPTION:OTP Bank Liga, 23. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-03-06-44@ftc
+UID:fradi-2027-03-06-45@ftc
 DTSTART;TZID=Europe/Budapest:20270306T180000
 DTEND;TZID=Europe/Budapest:20270306T200000
 SUMMARY:⚽️Ferencvárosi TC – Vasas FC
@@ -383,7 +391,7 @@ LOCATION:Budapest, Groupama Aréna
 DESCRIPTION:OTP Bank Liga, 24. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-03-13-45@ftc
+UID:fradi-2027-03-13-46@ftc
 DTSTART;TZID=Europe/Budapest:20270313T180000
 DTEND;TZID=Europe/Budapest:20270313T200000
 SUMMARY:⚽️ETO FC – Ferencvárosi TC
@@ -391,7 +399,7 @@ LOCATION:Győr, ETO Stadion
 DESCRIPTION:OTP Bank Liga, 25. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-03-20-46@ftc
+UID:fradi-2027-03-20-47@ftc
 DTSTART;TZID=Europe/Budapest:20270320T180000
 DTEND;TZID=Europe/Budapest:20270320T200000
 SUMMARY:⚽️ZTE FC – Ferencvárosi TC
@@ -399,7 +407,7 @@ LOCATION:Zalaegerszeg, ZTE Aréna
 DESCRIPTION:OTP Bank Liga, 26. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-04-03-47@ftc
+UID:fradi-2027-04-03-48@ftc
 DTSTART;TZID=Europe/Budapest:20270403T180000
 DTEND;TZID=Europe/Budapest:20270403T200000
 SUMMARY:⚽️Ferencvárosi TC – Újpest FC
@@ -407,7 +415,7 @@ LOCATION:Budapest, Groupama Aréna
 DESCRIPTION:OTP Bank Liga, 27. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-04-10-48@ftc
+UID:fradi-2027-04-10-49@ftc
 DTSTART;TZID=Europe/Budapest:20270410T180000
 DTEND;TZID=Europe/Budapest:20270410T200000
 SUMMARY:⚽️Puskás Akadémia FC – Ferencvárosi TC
@@ -415,7 +423,7 @@ LOCATION:Felcsút, Pancho Aréna
 DESCRIPTION:OTP Bank Liga, 28. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-04-17-49@ftc
+UID:fradi-2027-04-17-50@ftc
 DTSTART;TZID=Europe/Budapest:20270417T180000
 DTEND;TZID=Europe/Budapest:20270417T200000
 SUMMARY:⚽️Ferencvárosi TC – Kispest–Honvéd FC
@@ -423,7 +431,7 @@ LOCATION:Budapest, Groupama Aréna
 DESCRIPTION:OTP Bank Liga, 29. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-04-24-50@ftc
+UID:fradi-2027-04-24-51@ftc
 DTSTART;TZID=Europe/Budapest:20270424T180000
 DTEND;TZID=Europe/Budapest:20270424T200000
 SUMMARY:⚽️Nyíregyháza Spartacus FC – Ferencvárosi TC
@@ -431,7 +439,7 @@ LOCATION:Nyíregyháza, Városi Stadion
 DESCRIPTION:OTP Bank Liga, 30. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-05-01-51@ftc
+UID:fradi-2027-05-01-52@ftc
 DTSTART;TZID=Europe/Budapest:20270501T180000
 DTEND;TZID=Europe/Budapest:20270501T200000
 SUMMARY:⚽️Ferencvárosi TC – MTK Budapest
@@ -439,7 +447,7 @@ LOCATION:Budapest, Groupama Aréna
 DESCRIPTION:OTP Bank Liga, 31. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-05-08-52@ftc
+UID:fradi-2027-05-08-53@ftc
 DTSTART;TZID=Europe/Budapest:20270508T193000
 DTEND;TZID=Europe/Budapest:20270508T213000
 SUMMARY:🇭🇺🏆 DöntőMagyar Kupa – Döntő
@@ -447,7 +455,7 @@ LOCATION:Budapest, Puskás Aréna
 DESCRIPTION:MOL Magyar Kupa – döntő
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-05-15-53@ftc
+UID:fradi-2027-05-15-54@ftc
 DTSTART;TZID=Europe/Budapest:20270515T180000
 DTEND;TZID=Europe/Budapest:20270515T200000
 SUMMARY:⚽️Kisvárda Master Good – Ferencvárosi TC
@@ -455,7 +463,7 @@ LOCATION:Kisvárda, Várkerti Stadion
 DESCRIPTION:OTP Bank Liga, 32. forduló
 END:VEVENT
 BEGIN:VEVENT
-UID:fradi-2027-05-22-54@ftc
+UID:fradi-2027-05-22-55@ftc
 DTSTART;TZID=Europe/Budapest:20270522T180000
 DTEND;TZID=Europe/Budapest:20270522T200000
 SUMMARY:⚽️Ferencvárosi TC – DVSC
