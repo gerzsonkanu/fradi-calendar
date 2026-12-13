@@ -38,6 +38,7 @@ MATCHES = [
     {"emoji": "🇭🇺🏆", "competition": "MOL Magyar Kupa", "date": "2026-09-12", "time": "13:00", "home": "DEAC", "away": "Ferencvárosi TC", "location": "Debrecen, Debreceni Egyetemi AC Sporttelep"},
     {"emoji": "🇭🇺🏆", "competition": "MOL Magyar Kupa", "date": "2026-10-28", "time": "12:30", "home": "Bicskei TC", "away": "Ferencvárosi TC", "location": "Bicske, Bicskei TC Sporttelep"},
     {"emoji": "🇭🇺🏆 Döntő", "competition": "MOL Magyar Kupa – döntő", "date": "2027-05-08", "time": "19:30", "home": "Magyar Kupa", "away": "Döntő", "location": "Budapest, Puskás Aréna"},
+    {"emoji": "🇭🇺🏆", "competition": "MOL Magyar Kupa", "date": "2027-02-10", "time": "14:00", "home": "Pécsi MFC", "away": "Ferencvárosi TC", "location": "Pécs, PMFC Stadion"},
 
     # --- OTP Bank Liga ---
     {"emoji": "⚽️", "competition": "OTP Bank Liga, 1. forduló",  "date": "2026-07-26", "time": "20:00", "home": "Paksi FC",                 "away": "Ferencvárosi TC",         "location": "Paks, Paksi FC Stadion"},
